@@ -1,633 +1,280 @@
-<!DOCTYPE html>
-<html class="no-js" lang="en">
-
+<!doctype html>
+<html lang="en" class="no-js">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>HUA Peng</title>
-    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700,900" rel="stylesheet">
-    <link rel="stylesheet" href="libs/font-awesome/css/font-awesome.min.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peng Hua (花鹏) | Nanoscience &amp; Technology</title>
+  <meta name="description" content="Peng Hua’s research on 2D crystals, colloidal assembly and magnetic granular systems. Explore publications, simulations and experiments at HKUST.">
+  <meta name="theme-color" content="#040d1d">
+  <link rel="canonical" href="https://phuaab.github.io/">
+  <link rel="icon" href="assets/lattice.svg" type="image/svg+xml">
+  <meta property="og:title" content="Peng Hua (花鹏) | Nanoscience &amp; Technology">
+  <meta property="og:description" content="Research on two-dimensional crystals, colloidal assembly and granular dynamics.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://phuaab.github.io/">
+  <meta property="og:image" content="https://phuaab.github.io/assets/colloids.webp">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script src="js/portfolio.js" defer></script>
+  <script src="js/gallery.js" defer></script>
 </head>
-
 <body>
-    <div id="mobile-menu-open" class="shadow-large">
-        <i class="fa fa-bars" aria-hidden="true"></i>
+  <a class="skip" href="#about" data-zh="跳至正文">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.1" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.4"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m6 4 13 8-13 8z" fill="currentColor"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v10A1.5 1.5 0 0 0 4 15.5h1"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#about"><img src="assets/lattice.svg" width="37" height="37" alt="">Peng Hua</a>
+      <div class="nav-actions">
+        <button id="language" class="js-only" lang="zh-CN"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg><span>中文</span></button>
+        <button id="menu-toggle" class="js-only" aria-label="Menu" data-label="菜单" aria-expanded="false" aria-controls="navigation"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+      <nav id="navigation" aria-label="Main" data-label="主导航">
+        <a href="#about" aria-current="location" data-zh="简介">About</a>
+        <a href="#projects" data-zh="研究">Research</a>
+        <a href="#publications" data-zh="论文">Publications</a>
+        <a href="#experience" data-zh="经历">Experience</a>
+        <a href="#education" data-zh="教育">Education</a>
+        <a href="#skills" data-zh="技能">Skills</a>
+        <a href="#contact" data-zh="联系">Contact</a>
+      </nav>
     </div>
-    <!-- End #mobile-menu-toggle -->
-    <header>
-        <div id="mobile-menu-close">
-            <span>Close</span> <i class="fa fa-times" aria-hidden="true"></i>
+  </header>
+  <main id="lead">
+    <section id="about" aria-labelledby="name" tabindex="-1">
+      <img class="hero-art" src="assets/colloids.webp" alt="" width="2022" height="778" fetchpriority="high">
+      <div class="wrap hero-content">
+        <h1 id="name"><span data-zh="花鹏">Peng Hua</span> <span class="other-name" lang="zh-CN" data-zh="Peng Hua">花鹏</span></h1>
+        <p class="degree" data-zh="纳米科学与技术博士">PhD in Nanoscience &amp; Technology</p>
+        <p class="university" data-zh="香港科技大学">The Hong Kong University of Science and Technology</p>
+        <p class="intro" data-zh="我结合分子动力学模拟、计算机视觉和实验，研究二维晶体如何熔化，以及磁场如何驱动颗粒形成有序结构。">I study how two-dimensional crystals melt and how particles organize in magnetic fields, using molecular dynamics, computer vision, and experiments.</p>
+        <div class="actions">
+          <a class="button primary" href="assets/CV_Peng_Hua_HKUST_08082025.pdf" download="Peng-Hua-CV-2025-08.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg><span data-zh="下载英文简历">Download CV</span></a>
+          <a class="button secondary" href="mailto:phuaab@connect.ust.hk"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg><span data-zh="联系我">Email me</span></a>
         </div>
-        <ul id="menu" class="shadow">
-            <li>
-                <a href="#about">About</a>
-            </li>
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-            <li>
-                <a href="#education">Education</a>
-            </li>
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-        </ul>
-    </header>
-    <!-- End header -->
-
-    <div id="lead">
-        <img class="coverpic-hober" />
-        <div id="lead-content">
-            <h1>Peng HUA (花鹏)</h1>
-            <h2>PhD in Nanoscience & Technology</h2>
-            <a href="assets/CV_Peng_Hua_HKUST_08082025.pdf" target="_blank" class="btn-rounded-white">Download Resume</a>
+      </div>
+    </section>
+    <section class="section wrap" id="projects" aria-labelledby="research-heading">
+      <div class="section-top">
+        <h2 id="research-heading" data-zh="研究项目">Selected research</h2>
+        <div class="filters js-only" role="group" aria-label="Filter research" data-label="筛选研究项目">
+          <button data-filter="all" aria-pressed="true" data-zh="全部">All</button>
+          <button data-filter="image" aria-pressed="false" data-zh="图表">Figures</button>
+          <button data-filter="video" aria-pressed="false" data-zh="视频">Videos</button>
         </div>
-        <!-- End #lead-content -->
-
-        <div id="lead-overlay"></div>
-
-        <div id="lead-down">
-            <span>
-                <i class="fa fa-chevron-down" aria-hidden="true"></i>
-            </span>
+      </div>
+      <div class="gallery">
+        <a class="project-link" data-kind="video" href="assets/fulls/md_simulation.mp4">
+          <div class="preview">
+            <img src="assets/thumbs/md_simulation.png" width="357" height="276" loading="lazy" alt="Red and blue particles in a binary crystal" data-alt="红蓝两种颗粒组成的二维晶体">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span class="sr" data-zh="视频">Video</span>0:08</span>
+          </div>
+          <h3 data-zh="二维二元晶体的熔化">Melting in 2D binary crystals</h3>
+          <p class="summary" data-zh="逐颗粒观察晶体熔化和重新结晶的过程。">A particle-by-particle view of a crystal melting and forming again.</p>
+          <span hidden class="details" data-zh="模拟追踪单层顺磁和非磁性颗粒。随着有效温度降低，有序晶体先进入六角相，再熔化为液体。温度继续降低时，顺磁颗粒形成晶体骨架，非磁性颗粒仍可自由运动。">The simulation follows paramagnetic and nonmagnetic particles in a single layer. As the effective temperature falls, an ordered crystal first enters a hexatic phase, then becomes a liquid. At still lower temperatures, the magnetic particles form a crystalline framework while the others remain mobile.</span>
+          <span hidden class="tools">LAMMPS, OVITO</span>
+          <time hidden datetime="2023-08" data-zh="2023 年 8 月">Aug 2023</time>
+        </a>
+        <a class="project-link" data-kind="image" href="assets/fulls/md_simulation3.jpg" data-full-alt="Structure factors with density maps for six samples in solid, hexatic and liquid phases" data-full-alt-zh="固相、六角相和液相中六组样本的结构因子及密度分布图">
+          <div class="preview">
+            <img src="assets/thumbs/md_simulation4.jpg" width="357" height="276" loading="lazy" alt="Local neighborhoods in an analysis of particle density" data-alt="用于分析颗粒密度的局部邻域示意图">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span class="sr" data-zh="图表">Figure</span></span>
+          </div>
+          <h3 data-zh="二维六角相的反超均匀性">Antihyperuniformity in 2D</h3>
+          <p class="summary" data-zh="比较固相、六角相和液相中的密度涨落。">How particle density varies across solid, hexatic, and liquid phases.</p>
+          <span hidden class="details" data-zh="我们比较了不同密度下的结构因子 S(k)。六角相的曲线有明显的极小值，在长波段重新上升。这种大尺度密度涨落是反超均匀性的特征。">We compared the structure factor S(k) at different densities. The hexatic samples show a pronounced minimum and a rise at long wavelengths. These large-scale density fluctuations are a sign of antihyperuniformity.</span>
+          <span hidden class="tools">Python, MATLAB</span>
+          <time hidden datetime="2025-07" data-zh="2025 年 7 月">Jul 2025</time>
+        </a>
+        <a class="project-link" data-kind="image" href="assets/fulls/magnetic.jpg" data-full-alt="Simulated magnetic fields and oscillations at a sample 3 cm above the rotor" data-full-alt-zh="模拟磁场及转子上方 3 厘米处样品的磁场振荡">
+          <div class="preview">
+            <img src="assets/thumbs/magnetic.jpg" width="357" height="276" loading="lazy" alt="Simulated magnetic field lines between a rotor and a dish" data-alt="转子和培养皿之间的模拟磁力线">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span class="sr" data-zh="图表">Figure</span></span>
+          </div>
+          <h3 data-zh="磁场驱动的集体运动">Magnetically driven collective motion</h3>
+          <p class="summary" data-zh="旋转磁场怎样让无序碰撞的颗粒形成有序图案。">How a rotating magnetic field turns chaotic collisions into ordered patterns.</p>
+          <span hidden class="details" data-zh="高速旋转的磁场使水中的钢珠先无序碰撞，随后形成有序图案。实验中，钢珠数量越多，形成有序结构所需的时间越短。我们模拟了转子和培养皿之间的磁场，转子表面的磁通密度为 480 mT。">At high rotation speeds, steel beads in water collide chaotically before settling into ordered patterns. In our experiments, larger groups organized faster. We modeled the field between the rotor and dish, with a magnetic flux density of 480 mT at the rotor surface.</span>
+          <span hidden class="tools">COMSOL, Python</span>
+          <time hidden datetime="2023-08" data-zh="2023 年 8 月">Aug 2023</time>
+        </a>
+        <a class="project-link" data-kind="image" href="assets/fulls/md_simulation2.png" data-full-alt="Binary mixtures and individual species compared at field strengths of 0, 3.3, 4.0 and 6.0" data-full-alt-zh="磁场强度为 0、3.3、4.0 和 6.0 时二元混合物与单一颗粒组分的对照">
+          <div class="preview">
+            <img src="assets/thumbs/md_simulation1.png" width="357" height="276" loading="lazy" alt="Six snapshots of local order at increasing magnetic field strengths" data-alt="六张不同磁场强度下的局部有序度分布图">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span class="sr" data-zh="图表">Figure</span></span>
+          </div>
+          <h3 data-zh="二元晶体中的重入有序现象">Reentrant order in a binary crystal</h3>
+          <p class="summary" data-zh="一系列模拟快照展示磁相互作用如何改变晶格。">A sequence of snapshots reveals how magnetic interactions reshape a lattice.</p>
+          <span hidden class="details" data-zh="磁场增强时，顺磁颗粒间的排斥力增大。模拟快照记录了三角晶格从失去有序性到熔化，最终形成固态骨架的过程。非磁性颗粒仍能在骨架内移动。">Increasing the magnetic field strengthens repulsion between paramagnetic particles. The snapshots track a triangular lattice as it loses order, melts, and eventually forms a solid framework containing mobile nonmagnetic particles.</span>
+          <span hidden class="tools">LAMMPS, Python, OVITO</span>
+          <time hidden datetime="2023-08" data-zh="2023 年 8 月">Aug 2023</time>
+        </a>
+        <a class="project-link" data-kind="video" href="assets/fulls/shear_modulus.mp4">
+          <div class="preview">
+            <img src="assets/thumbs/shear_modulus.png" width="357" height="276" loading="lazy" alt="Shear modulus plotted against magnetic field strength" data-alt="剪切模量随磁场强度的变化曲线">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span class="sr" data-zh="视频">Video</span>0:14</span>
+          </div>
+          <h3 data-zh="相变过程中的剪切模量">Shear modulus during melting</h3>
+          <p class="summary" data-zh="动画展示了材料的刚性如何随磁场变化。">An animated plot tracks how the material loses rigidity as the field changes.</p>
+          <span hidden class="details" data-zh="随着磁场增强，晶体经历短暂的六角相，随后熔化。液相的剪切模量接近零。当固态骨架在可移动的颗粒之间形成时，剪切模量略有回升。">As the field increases, the crystal passes through a narrow hexatic regime and melts. The shear modulus drops to nearly zero in the liquid, then rises slightly as a solid framework forms around mobile particles.</span>
+          <span hidden class="tools">Python, Manim</span>
+          <time hidden datetime="2024-03" data-zh="2024 年 3 月">Mar 2024</time>
+        </a>
+        <a class="project-link" data-kind="video" href="assets/fulls/magnet_grid.mp4">
+          <div class="preview">
+            <img src="assets/thumbs/simulation.jpg" width="357" height="276" loading="lazy" alt="Computed field around two parallel magnet arrays" data-alt="两组平行磁体周围的计算场分布">
+            <span class="media-tag"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span class="sr" data-zh="视频">Video</span>0:02</span>
+          </div>
+          <h3 data-zh="静磁力与颗粒轨迹">Magnetostatic forces and particle paths</h3>
+          <p class="summary" data-zh="模拟磁体阵列之间的作用力及附近颗粒的运动。">Modeling the forces between magnet arrays and the motion of nearby particles.</p>
+          <span hidden class="details" data-zh="动画用颜色表示速率，展示颗粒在 3 × 3 磁体阵列周围的轨迹。颗粒追踪模型考虑了磁力、布朗运动和流体阻力。另一项模拟计算了两条平行磁条之间的作用力，每条磁条由六块 1.8 × 1.8 × 0.4 毫米的 N52 钕磁体组成。">The animation shows particle paths around a 3 × 3 array of magnets. Color indicates speed. The particle model accounts for magnetic forces, Brownian motion, and fluid drag. In a separate model, we calculated the forces between two parallel strips, each made of six N52 neodymium magnets measuring 1.8 × 1.8 × 0.4 mm.</span>
+          <span hidden class="tools">COMSOL, SolidWorks</span>
+          <time hidden datetime="2025-04" data-zh="2025 年 4 月">Apr 2025</time>
+        </a>
+      </div>
+    </section>
+    <section class="tint" id="publications" aria-labelledby="pub-title">
+      <div class="wrap section split">
+        <h2 id="pub-title" data-zh="学术论文">Publications</h2>
+        <div class="rows">
+          <article>
+            <div class="citation"><span data-zh="博士论文">Doctoral thesis</span> · HKUST · 2026</div>
+            <h3><a href="https://doi.org/10.14711/thesis-hdl174685" target="_blank" rel="noopener" lang="en">Studies on Antihyperuniformity of 2D Phases, Colloidal Assembly, and Granular Motions</a></h3>
+            <p><strong>Peng Hua</strong> · <span data-zh="导师韩一龙教授">Supervised by Prof. Yilong Han</span></p>
+          </article>
+          <article>
+            <div class="citation">Matter · 2024 · 7(1), 19–22</div>
+            <h3><a href="https://doi.org/10.1016/j.matt.2023.12.013" target="_blank" rel="noopener" lang="en">Searching for various melting scenarios of 2D crystals</a></h3>
+            <p><strong>Peng Hua</strong>, Yilong Han</p>
+          </article>
+          <article>
+            <div class="citation">Fuel · 2021 · 290, 120080</div>
+            <h3><a href="https://doi.org/10.1016/j.fuel.2020.120080" target="_blank" rel="noopener" lang="en">Machine learning assisted rediscovery of methane storage and separation in porous carbon from material literature</a></h3>
+            <p>Chi Zhang, Dawei Li, Yunchao Xie, David Stalla, <strong>Peng Hua</strong>, Duy Tung Nguyen, Ming Xin, Jian Lin</p>
+          </article>
         </div>
-        <!-- End #lead-down -->
+      </div>
+    </section>
+    <section class="wrap section split" id="experience" aria-labelledby="exp-title">
+      <h2 id="exp-title" data-zh="研究经历">Experience</h2>
+      <div class="rows">
+        <article>
+          <div class="citation" data-zh="2023 年 9 月开始">Started Sep 2023</div>
+          <h3 data-zh="外场驱动的颗粒集体动力学">Field-driven granular dynamics</h3>
+          <div class="supervisor" data-zh="香港科技大学 · 韩一龙教授">HKUST · Prof. Yilong Han</div>
+          <p data-zh="我将 YOLO、U-Net 与 OpenCV 结合，用于追踪高速运动的钢珠，在磁场干扰下的分割准确率超过 95%。我用 COMSOL 和 C++ 模拟颗粒接触、电磁场和流体运动，研究有序图案的形成机制。">I combined YOLO, U-Net, and OpenCV to track fast-moving beads with over 95% segmentation accuracy under magnetic interference. I modeled particle contact, electromagnetic fields, and fluid motion in COMSOL and C++ to study how patterns form.</p>
+        </article>
+        <article>
+          <div class="citation" data-zh="2021 年 9 月开始">Started Sep 2021</div>
+          <h3 data-zh="受限空间中的磁控颗粒系统">Magnetically tunable systems in confinement</h3>
+          <div class="supervisor" data-zh="香港科技大学 · 韩一龙教授">HKUST · Prof. Yilong Han</div>
+          <p data-zh="我用 LAMMPS 研究二维晶体的熔化与缺陷演化，制作深度为 1 微米的通道，将颗粒限制在单层内。我还通过光刻制备 SU-8 微型机器人，并用电子束曝光制备用于传热实验的纳米颗粒。">I used LAMMPS to study melting and defects in two-dimensional crystals. I fabricated 1 μm deep channels to confine particles to one layer, patterned SU-8 microrobots with photolithography, and used electron-beam lithography to make nanoparticles for heat-transfer experiments.</p>
+        </article>
+        <article>
+          <div class="citation" data-zh="2020 年 9 月至 2021 年 7 月">Sep 2020 – Jul 2021</div>
+          <h3 data-zh="碳酸钙成核机制">Calcium carbonate nucleation</h3>
+          <div class="supervisor" data-zh="香港科技大学 · Richard Lakerveld 教授">HKUST · Prof. Richard Lakerveld</div>
+          <p data-zh="我监测电导率以测量过饱和溶液中的碳酸钙成核过程。基于电导率、pH 和温度训练的集成学习模型，对主要成核路径的预测准确率超过 92%。">I monitored conductivity to measure calcium carbonate nucleation in supersaturated solutions. An ensemble model trained on conductivity, pH, and temperature predicted the dominant nucleation pathway with over 92% accuracy.</p>
+        </article>
+        <article>
+          <div class="citation" data-zh="2018 年 9 月至 2020 年 7 月">Sep 2018 – Jul 2020</div>
+          <h3 data-zh="多孔碳材料的机器学习筛选">Machine learning for porous carbon</h3>
+          <div class="supervisor" data-zh="密苏里大学 · Jian Lin 教授">University of Missouri · Prof. Jian Lin</div>
+          <p data-zh="我整理了超过 2,100 个多孔碳样本的数据，用于预测甲烷吸附量。结合神经网络与梯度提升树的模型能够筛选天然气净化材料，识别高性能材料的准确率达到 90%。">I compiled data on more than 2,100 porous carbon samples to predict methane uptake. A hybrid neural network and gradient-boosted tree model identified high-performing materials for natural gas purification with 90% accuracy.</p>
+        </article>
+        <article>
+          <div class="citation" data-zh="2018 年 8 月至 2019 年 8 月">Aug 2018 – Aug 2019</div>
+          <h3 data-zh="电池正极材料">Battery cathode materials</h3>
+          <div class="supervisor" data-zh="密苏里大学 · Yangchuan Xing 教授">University of Missouri · Prof. Yangchuan Xing</div>
+          <p data-zh="我合成了层状 LiMn₀.₄Ni₀.₄Co₀.₂O₂ 正极材料，在真空条件下组装纽扣电池，并用 MATLAB 分析 ARBIN 电池测试数据。">I synthesized layered LiMn₀.₄Ni₀.₄Co₀.₂O₂ cathodes, assembled coin cells under vacuum, and analyzed ARBIN battery test data in MATLAB.</p>
+        </article>
+      </div>
+    </section>
+    <section class="tint" id="education" aria-labelledby="edu-title">
+      <div class="wrap section split">
+        <div class="edu-lead">
+          <h2 id="edu-title" data-zh="教育背景">Education</h2>
+          <img class="portrait" src="assets/portrait_cut.jpg" alt="Peng Hua at the University of Missouri" data-alt="花鹏在密苏里大学" loading="lazy" width="471" height="495">
+        </div>
+        <div class="rows">
+          <article>
+            <div class="citation">2021 – 2026</div>
+            <h3 data-zh="纳米科学与技术博士">PhD in Nanoscience &amp; Technology</h3>
+            <div class="school" data-zh="香港科技大学">The Hong Kong University of Science and Technology</div>
+            <p data-zh="红鸟博士奖学金（前 5%）及 2023–24 学年最佳助教奖">RedBird PhD Award (top 5%) and Best TA Award, 2023–24</p>
+          </article>
+          <article>
+            <div class="citation">2020 – 2021</div>
+            <h3 data-zh="化学及生物分子工程硕士">Master’s in Chemical &amp; Biomolecular Engineering</h3>
+            <div class="school" data-zh="香港科技大学">The Hong Kong University of Science and Technology</div>
+            <p data-zh="工学院优秀学生奖学金（前 3%） · GPA 3.86/4.3">School of Engineering Excellent Student Scholarship (top 3%) · GPA 3.86/4.3</p>
+          </article>
+          <article>
+            <div class="citation">2016 – 2020</div>
+            <h3 data-zh="化学工程学士">Bachelor’s in Chemical Engineering</h3>
+            <div class="school" data-zh="密苏里大学哥伦比亚分校">University of Missouri–Columbia</div>
+            <p data-zh="以优异成绩毕业（Magna Cum Laude） · Tau Beta Pi 会员（前 3%） · GPA 3.89/4.0">Magna cum laude · Tau Beta Pi member (top 3%) · GPA 3.89/4.0</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section split" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title" data-zh="专业技能">Skills</h2>
+      <dl class="skills">
+        <div><dt data-zh="模拟与建模">Simulation</dt><dd>COMSOL, LAMMPS, OVITO, Aspen Plus, SolidWorks, AutoCAD</dd></div>
+        <div><dt data-zh="编程">Programming</dt><dd>Python, C, C++, C#, MATLAB, Java, Swift, HTML, CSS</dd></div>
+        <div><dt data-zh="计算机视觉">Computer vision</dt><dd data-zh="OpenCV、YOLO、U-Net、图像分割与颗粒追踪">OpenCV, YOLO, U-Net, image segmentation and particle tracking</dd></div>
+        <div><dt data-zh="实验技术">Lab techniques</dt><dd data-zh="光刻、电子束曝光、纳米级 3D 打印、光镊">Photolithography, electron-beam lithography, nanoscale 3D printing, optical tweezers</dd></div>
+        <div><dt data-zh="可视化与媒体">Visualization &amp; media</dt><dd>Blender, Manim, Adobe After Effects, Premiere Pro, Audition</dd></div>
+        <div><dt data-zh="语言">Languages</dt><dd data-zh="普通话、粤语、英语、德语">Mandarin, Cantonese, English, German</dd></div>
+      </dl>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <div class="section split">
+        <h2 data-zh="联系方式">Contact</h2>
+        <address>
+          <div class="email">
+            <a href="mailto:phuaab@connect.ust.hk">phuaab@connect.ust.hk</a>
+            <button class="js-only" id="copy-email" aria-label="Copy email address" data-label="复制电子邮箱"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button>
+            <span role="status" id="copy-status"></span>
+          </div>
+          <p data-zh="香港科技大学物理系 4141 实验室">Lab 4141, Department of Physics, HKUST, Hong Kong</p>
+          <p><span data-zh="手机及微信">Mobile &amp; WeChat</span> <a href="tel:+8613316921389">+86 133 1692 1389</a> <span class="sep">·</span> <span data-zh="香港">Hong Kong</span> 5483 3255</p>
+          <div class="profiles">
+            <a href="https://github.com/phuaab" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/peng-hua-b799b8223/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="assets/CV_Peng_Hua_HKUST_08082025.pdf" target="_blank" rel="noopener" data-zh="英文简历（2025 年 8 月）">CV (August 2025)</a>
+          </div>
+        </address>
+      </div>
+      <div class="bottom"><span>© <span id="year">2026</span> Peng Hua</span><a href="#about" data-zh="回到顶部">Back to top</a></div>
     </div>
-    <!-- End #lead -->
-
-    <div id="about">
-        <h2 class="heading">About Me</h2>
-        <div class="container">
-            <div class="row">
-
-                <div class="col-md-4">
-                    <img class="portrait" src="assets/portrait_cut.jpg" alt="protrait image">
-                </div>
-                <div class="col-md-8 vertical-center">
-                    <p>
-                        Currently a <span class="highlight">4th-year PhD candidate</span> in <strong>Nanoscience & Technology</strong> at the Hong Kong University of Science and Technology <em>(香港科技大学)</em>, researching multiphysics simulation 
-                        and image segmentation using deep learning and AI, employing Molecular Dynamics <em>(LAMMPS)</em> and photolithography experiments.
-                    </p>
-                </div>
-
-            </div>
-        </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="viewer-title" aria-describedby="viewer-text">
+    <div class="viewer-toolbar">
+      <div class="viewer-controls">
+        <button id="viewer-prev" data-label="上一个项目" aria-label="Previous project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+        <span id="viewer-position" aria-live="polite"></span>
+        <button id="viewer-next" data-label="下一个项目" aria-label="Next project"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+      <a id="viewer-original" target="_blank" rel="noopener" data-zh="打开原文件">Open original</a>
+      <button id="viewer-close" data-label="关闭" aria-label="Close" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
     </div>
-    <!-- End #about -->
-
-    <div id="experience" class="background-alt">
-        <h2 class="heading">Experience</h2>
-        <div id="experience-timeline">
-
-            <!-- One Experience Block -->
-            <div data-date="2023.09 - Present">
-                <h3>Modeling of Field-Driven Granular Collective Dynamics</h3>
-                <div class="header-row"> <!-- 新增包裹容器 -->
-                    <h4>
-                        <span>Supervisor: Prof. Yilong Han (韩一龙教授)</span>
-                    </h4>
-                    <h5>
-                        HKUST
-                    </h5>
-                </div>
-                <p>
-                    <li style="margin-bottom: 10px;">Developed a hybrid machine vision framework <em>(YOLO-Unet-OpenCV)</em> for high-speed granular tracking,
-                    achieving >95% segmentation accuracy under magnetic interference.</li>
-                    <!-- <br> -->
-                    <li>Simulated collective bead motions via <em>COMSOL & C++</em> simulation, coupling electromagnetic fields, contact mechanics, and fluid-structure interactions to resolve self-organized pattern formation.</li>
-                </p>
-            </div>
-            <!-- End of One Experience Block -->
-
-
-
-            <div data-date="2021.09 – Present">
-                <h3>Multiscale Dynamics of Magnetically Programmable Confined Systems</h3>
-                <div class="header-row"> <!-- 新增包裹容器 -->
-                    <h4>
-                        <span>Supervisor: Prof. Yilong Han (韩一龙教授)</span>
-                    </h4>
-                    <h5>
-                        HKUST
-                    </h5>
-                </div>
-                <p>
-                    <li style="margin-bottom: 10px;">Simulated 2D phase transitions in binary system via <em>LAMMPS</em>, revealing critical melting dynamics and defect
-                    evolution under thermal gradients.</li>
-                    <!-- <br> -->
-                    <li style="margin-bottom: 10px;">Engineered 50-nm accuracy E-beam lithography nanoparticles for enhanced thermal dissipation, achieving
-                    40% heat transfer efficiency matching <em>COMSOL</em> electro-thermal predictions.</li>
-                    <li style="margin-bottom: 10px;"> Assembled SU8-based microrobots via photolithography, enabling magnetic-field-driven collective shape morphing for targeted drug delivery with 1 μm spatial precision.</li>   
-                    <li>Designed a monolayer-confined microchannel (depth = 1 μm) to spatially confine micron-scale particles in
-                    2D, enabled precise probing of low-dimensional dynamics.</li>
-                </p>
-            </div>
-
-            <div data-date="2020.09 – 2020.07">
-                <h3>Machine Learning in Calcium Carbonate Nucleation Mechanism</h3>
-                <div class="header-row"> <!-- 新增包裹容器 -->
-                    <h4>
-                        <span>Supervisor: Prof. Richard Lakerveld</span>
-                    </h4>
-                    <h5>
-                        HKUST
-                    </h5>
-                </div>
-                <p>
-                    <li style="margin-bottom: 10px;">Developed a conductivity-based kinetic assay for CaCO₃ nucleation in supersaturated solutions, correlating
-                    ion depletion rates with amorphous-to-crystalline phase transitions</li>
-                    <!-- <br> -->
-                    <li>Trained an ensemble learning algorithm <em>(MATLAB)</em> on multimodal data (conductivity/pH/temperature),
-                    predicting dominant nucleation pathways (dense liquid phase vs. direct ion attachment) with >92% accuracy.</li>
-                </p>
-            </div>            
-
-            <div data-date="2018.09 – 2020.07">
-                <h3>Machine Learning Assisted Discovery in Porous Carbon</h3>
-                <div class="header-row"> <!-- 新增包裹容器 -->
-                    <h4>
-                        <span>Supervisor: Prof. Jian Lin</span>
-                    </h4>
-                    <h5>
-                        MIZZOU
-                    </h5>
-                </div>
-                <p>
-                    <li style="margin-bottom: 10px;">Constructed a database of 2,100+ porous carbon samples with 12 descriptors (SSA: 200–3,500 m²/g, PSD:
-                    0.5–50 nm, surface functionalities) for methane uptake prediction (±3.5% error vs. experimental).</li>
-                    <!-- <br> -->
-                    <li>Developed a <em>hybrid MLP-GBDT model</em> trained on CO₂ adsorption isotherms to predict CO₂/CH₄ selectivity ratios, achieving 90% accuracy in 
-                        identifying top-performing materials for natural gas purification.</li>
-                </p>
-            </div>                        
-
-            <div data-date="2018.08 – 2019.08">
-                <h3>Electrochemical Performance of Cathode Material</h3>
-                <div class="header-row"> <!-- 新增包裹容器 -->
-                    <h4>
-                        <span>Supervisor: Prof. Yangchuan Xing</span>
-                    </h4>
-                    <h5>
-                        MIZZOU
-                    </h5>
-                </div>
-                <p>
-                    <li style="margin-bottom: 10px;">Conducted experiments including preparing and synthesizing LiMn<sub>0.4</sub>Ni<sub>0.4</sub>Co<sub>0.2</sub>O<sub>2</sub>
-                    layered compounds, assembled coin cells under vacuum condition, operated ARBIN battery tester independently.</li>
-                    <!-- <br> -->
-                    <li>Selected material characterization methods and analyzed test data <em>(MATLAB)</em> independently.</li>
-                </p>
-            </div>                        
-
-
-        </div>
+    <div id="viewer-media"></div>
+    <div class="viewer-caption">
+      <h2 id="viewer-title" aria-live="polite"></h2>
+      <p id="viewer-text"></p>
+      <p class="byline"><span data-zh="花鹏、韩一龙">Peng Hua, Yilong Han</span> · <span id="viewer-date"></span> · <span id="viewer-tools"></span></p>
     </div>
-    <!-- End #experience -->
-
-    <div id="education">
-        <h2 class="heading">Education</h2>
-
-        <!-- One Education Block -->
-        <div class="education-block">
-            <h3>The Hong Kong University of Science and Technology</h3>
-            <span class="education-date">2021.09 - Present</span>
-            <h4 style="margin-bottom: 7px;">Nanoscience and Technology (PhD)</h4>
-            <p>
-                RedBird PhD (top 5%) Scholarship
-            </p>
-        </div>
-
-        <div class="education-block">
-            <h3>The Hong Kong University of Science and Technology</h3>
-            <span class="education-date">2020.09 - 2021.08</span>
-            <h4 style="margin-bottom: 7px;">Master of Chemical & Biomolecular Engineering</h4>
-            <p>
-                School of Engineering Excellent Student (top 3%) <br>
-                <strong>GPA: 3.86/4.3 (Excellent)</strong>
-            </p>
-        </div>
-        
-        <div class="education-block">
-            <h3>University of Missouri-Columbia, U.S.A.</h3>
-            <span class="education-date">2016.08 - 2020.05</span>
-            <h4 style="margin-bottom: 7px;">Bachelor of Chemical Engineering</h4>
-            <p>
-                Member of Tau Beta Pi (top 3%) <br>
-                <strong>GPA: 3.89/4.0 (Magna Cum Laude)</strong>
-            </p>
-        </div>        
-        <!-- End of One Education Block -->
-    </div>
-    <!-- End #education -->
-
-    <div id="projects" class="background-alt-nth">
-        <h2 class="heading">Research Projects</h2>
-        <div class="container">
-
-            <!-- One Project 2D Block -->
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-image">
-                        <img class="image" src="assets/thumbs/md_simulation1.png" 
-                                           alt="assets/fulls/md_simulation2.png" 
-                                           data-title="2D Melting in Binary Crystals"
-                                           data-description="Decreasing temperature usually solidifies liquid. Our simulation, however, demonstrates that a two-dimensional solid with triangular lattices composed of paramagnetic and non-paramagnetic particles can melt into a hexatic phase and then into liquid. By further decreasing the effective temperature, i.e. enhancing particles' repulsion by increasing magnetic field, the liquid eventually re-solidifies into a crystalline skeleton of paramagnetic particles filled with fluidic non-paramagnetic particles.
-                                           "
-                                           data-date="2023-08-01"
-                                           data-author="Peng HUA, Yilong Han"
-                                           data-software="LAMMPS, Python, OVITO" />
-                    </div>
-                </div>    
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>2D Melting in Binary Crystals (LAMMPS)</h3>
-                </div>    
-            </div>
-            <!-- End of One Project 2D Block -->
-
-
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-image">
-                        <img class="image" src="assets/thumbs/md_simulation4.jpg" 
-                                           alt="assets/fulls/md_simulation3.jpg" 
-                                           data-title="Antihyperuniformity in 2D Hexatic Phase"
-                                           data-description="This figure analyzes structure factors S(k) across different densities and phases. Crucially, in the hexatic phase (ρ=0.7080,0.6920,0.6860), the pronounced minimum in S(k) reveals ​significantly enhanced density fluctuations. This characteristic demonstrates ​antihyperuniformity​ - where density variations exceed those of a Poisson-distributed system (dashed black line). Such extreme fluctuations are distinctive to the hexatic phase, contrasting with the more uniform solid phase and the flatter liquid-phase S(k).
-                                           "
-                                           data-date="2025-07-01"
-                                           data-author="Peng HUA, Yilong Han"
-                                           data-software="LAMMPS, Python, MatLab" />
-                    </div>
-                </div>    
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>Antihyperuniformity in Hexatic Phase (HOOMD)</h3>
-                </div>    
-            </div>
-
-
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-image">
-                        <img class="image" src="assets/thumbs/magnetic.jpg" 
-                                           alt="assets/fulls/magnetic.jpg" 
-                                           data-title="Magnetic-field-induced collective motions (COMSOL)
-                                           "
-                                           data-description="This project investigates magnetic bead aggregation in high-speed rotating magnetic fields. As shown in Fig. c, chaotic collisions dominate at extreme rotation speeds, initially preventing ordered aggregation. Surprisingly, after a characteristic time interval, the system spontaneously self-organizes into novel structural patterns. Crucially, we observed a ​negative correlation​ between aggregation time and bead count—systems with more beads formed ordered structures faster. This phenomenon, visualized through magnetic field simulations (Figs. a-c) with rotor surface fields reaching 480 mT, demonstrates how kinetic energy can be harnessed to drive emergent order in granular systems."
-                                           data-date="2023-08-01"
-                                           data-author="Peng HUA, Yilong Han"
-                                           data-software="Python, COMSOL" />
-                    </div>
-                </div>    
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>Magnetic-field-induced collective motions (COMSOL)</h3>
-                </div>    
-            </div>
-
-            
-        </div>
-    </div>
-
-
-    <div id="projects" class="background-alt-nth">
-        <h2 class="heading">Research Video Demos</h2>
-        <div class="container">
-
-            <!-- One Project Video Block -->
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-video">
-                        <img class="image" src="assets/thumbs/md_simulation.png" 
-                                            alt="assets/fulls/md_simulation.mp4" 
-                                            data-title="Binary Crystals Melting Simulation"
-                                            data-description="This video demonstrates the melting process of a two-dimensional binary crystal system composed of paramagnetic and non-paramagnetic particles. The simulation shows how the system transitions from a solid state to a hexatic phase and finally to a liquid state as the effective temperature is decreased by increasing the magnetic field. The re-solidification into a crystalline skeleton of paramagnetic particles filled with fluidic non-paramagnetic particles is also illustrated.
-                                            "
-                                            data-date="2023-08-01"
-                                            data-author="Peng HUA, Yilong HAN"
-                                            data-software="LAMMPS, OVITO" />
-                    </div>    
-                </div>
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>2D Melting in Binary Crystals (LAMMPS)</h3>
-                </div>                                    
-            </div>
-            
-
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-video">
-                        <img class="image" src="assets/thumbs/shear_modulus.png" 
-                                            alt="assets/fulls/shear_modulus.mp4" 
-                                            data-title="Shear Modulus in Binary Crystals"
-                                            data-description="This animation illustrates how a binary crystal system transitions between phases as magnetic field strength (B) increases: starting in a stable crystal state (high shear modulus G in yellow), it sharply melts into a liquid (blue) at B~2.5, enters an intermediate hexatic phase (green) with partial order around B~4.5, and finally forms a mixed solid skeleton & liquid phase (pink) where G fluctuates at low values as B approaches 7.
-                                            "
-                                            data-date="2024-03-01"
-                                            data-author="Peng HUA, Yilong HAN"
-                                            data-software="Python, Manim" />
-                    </div>    
-                </div>
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>Shear Modulus in Binary Crystals (Maniam)</h3>
-                </div>                                    
-            </div>            
-
-            <div class="project shadow-large">
-                <div class="project-content"> <!-- 新增Flex容器 -->
-                    <div class="project-video">
-                        <img class="image" src="assets/thumbs/simulation.jpg" 
-                                            alt="assets/fulls/magnet_grid.mp4" 
-                                            data-title="Magnetostatic Force Simulation"
-                                            data-description="1. Magnetostatic Force Simulation: Calculated the repulsive/attractive forces between two parallel strips, each composed of ​six stacked N52-grade neodymium magnets​ (dimensions: 1.8 mm × 1.8 mm × 0.4 mm). The simulation addressed geometric complexity, material nonlinearity, and boundary condition optimization to ensure accuracy at sub-millimeter separation distances.2. Magnetic Particle Tracing: Employed the ​Particle Tracing Module​ to model the motion of magnetic nanoparticles (e.g., SPIONs) under competing forces—magnetophoresis​ (induced by permanent magnets), ​Brownian motion, and ​fluid drag—within a microfluidic or porous media environment
-                                            "
-                                            data-date="2025-04-01"
-                                            data-author="Peng HUA, Yilong HAN"
-                                            data-software="COMSOL, SolidWorks" />
-                    </div>    
-                </div>
-                <div class="project-text"> <!-- 下侧描述 -->
-                    <h3>Magnetostatic Force Simulation (COMSOL)</h3>
-                </div>                                    
-            </div>            
-            
-            <!-- End of One Project Video Block -->
-
-
-        </div>
-    </div>
-
-    <!-- <div id="projects" class="background-alt-nth">
-        <h2 class="heading">3D Models</h2>
-        <div class="container"> -->
-
-            <!-- One Project 3DModel Block -->
-            <!-- <div class="project shadow-large">
-                <div class="project-glb">
-                    <img class="image" src="assets/thumbs/model03-thumb.jpg" alt="assets/fulls/model03-full.glb" />
-                </div>
-            </div> -->
-            <!-- End of One Project 3DModel Block -->
-
-
-            <!-- <div class="project shadow-large">
-                <div class="project-glb">
-                    <img class="image" src="assets/thumbs/model04-thumb.jpg" alt="assets/fulls/model04-full.glb" />
-                </div>
-            </div>
-
-        </div>
-    </div>
-
-
-    <div id="projects" class="background-alt-nth">
-        <h2 class="heading">Unity3d Projects</h2>
-        <div class="container-game"> -->
-
-            <!-- One Project Game Block -->
-            <!-- <div class="project-game shadow-large">
-                <div class="project-image">
-                    <img src="assets/thumbs/project02-thumb.jpg" />
-                </div>
-                <div class="project-info">
-                    <h3>Flappy bird demo</h3>
-                    <p>
-                        这是一个Flappy bird 的 Demo.
-                    </p>
-                    <a href="https://curryricegames.itch.io/flappybird-demo" target="_blank">View Project</a>
-                </div>
-            </div> -->
-            <!-- End of One Project Game Block -->
-
-            <!-- <div class="project-game shadow-large">
-                <div class="project-image">
-                    <img src="assets/thumbs/Counter-thumb.jpg" />
-                </div> -->
-                <!-- End .project-image -->
-                <!-- <div class="project-info">
-                    <h3>Counter webgl demo</h3>
-                    <p>
-                        这是一个在itch.io上的Counter Webgl 的 Demo.
-                    </p>
-                    <a href="https://curryricegames.itch.io/countertest" target="_blank">View Project</a>
-                </div> -->
-                <!-- End .project-info -->
-            <!-- </div> -->
-            <!-- End .project -->
-            <!-- <div class="project-game shadow-large">
-                <div class="project-image">
-                    <img src="assets/thumbs/Counter-thumb.jpg" />
-                </div> -->
-                <!-- End .project-image -->
-                <!-- <div class="project-info">
-                    <h3>Counter webgl demo</h3>
-                    <p>
-                        这是一个在Github pages上的Counter Webgl 的 Demo.
-                    </p>
-                    <a href="https://bretthuang2019.github.io/CounterWebgl/" target="_blank">View Project</a>
-                </div> -->
-                <!-- End .project-info -->
-            <!-- </div> -->
-            <!-- End .project -->
-        <!-- </div> -->
-    <!-- </div> -->
-
-    <!-- Different media viewers -->
-
-    <!-- image viewer -->
-    <!-- <div class="overlay-viewer" id="image-viewer">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="full-image">
-    </div> -->
-    <!-- 模态框结构改造 -->
-    <div class="overlay-viewer" id="image-viewer">
-        <span class="close">&times;</span>
-        <div class="modal-container">
-            <div class="modal-image">
-                <img id="full-image" src="" alt="Zoomed Image">
-                <!-- 添加导航按钮 -->
-                <button id="btn-prev" class="nav-btn">❮</button>
-                <button id="btn-next" class="nav-btn">❯</button>
-            </div>
-            <div class="description-panel">
-                <h3 id="image-title"></h3>
-                <p id="image-description"></p>
-                <div class="meta-info">
-                    <span>Date: &nbsp <span id="image-date"></span></span>  <br>
-                    <span>Author: &nbsp <span id="image-author"></span></span> <br>
-                    <span>Software: &nbsp  <span id="image-software"></span></span>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End of image viewer -->
-
-    <!-- video viewer -->
-    <div class="overlay-viewer" id="video-viewer">
-        <span class="close">&times;</span>
-        <div class="modal-container-video"></div>
-            <div class="modal-video">
-                <video id="full-video"  controls autoplay loop src="#">
-                    Your browser does not support HTML5 video element.
-                </video>
-                <!-- 添加导航按钮 -->
-                <button id="video-prev" class="nav-btn">❮</button>
-                <button id="video-next" class="nav-btn">❯</button>
-            </div>    
-                <div class="description-panel">
-                <h3 id="video-title"></h3>
-                <p id="video-description"></p>
-                <div class="meta-info">
-                    <span>Date: &nbsp <span id="video-date"></span></span>  <br>
-                    <span>Author: &nbsp <span id="video-author"></span></span> <br>
-                    <span>Software: &nbsp  <span id="video-software"></span></span>
-                </div>
-            </div>        
-    </div>
-    <!-- End of video viewer -->
-
-    <!-- glb viewer -->
-    <div class="overlay-viewer" id="glb-viewer">
-        <span class="close">&times;</span>
-        <model-viewer id="full-glb" class="glb-content" src="#" autoplay ar shadow-intensity="1" camera-controls
-            auto-rotate></model-viewer>
-    </div>
-    <!-- End of glb viewer -->
-
-
-    <!-- End #projects -->
-
-    <div id="skills">
-        <h2 style="margin-bottom: 20px;" class="heading">Language Skills</h2>
-        <ul style="margin-bottom: 20px;">
-            <li>Mandarin</li>
-            <li>Cantonese</li>
-            <li>English</li>
-            <li>German</li>
-        </ul>
-        <h2 style="margin-bottom: 20px;" class="heading">Computer Languages</h2>
-        <ul style="margin-bottom: 20px;">
-            <li>C</li>
-            <li>C#</li>
-            <li>C++</li>
-            <li>Python</li>
-            <li>JAVA</li>
-            <li>Swift</li>
-            <li>MatLab</li>
-            <li>HTML</li>
-            <li>CSS</li>
-        </ul>
-        <h2 style="margin-bottom: 20px;" class="heading">Software Skills</h2>
-        <ul style="margin-bottom: 0px;">
-            <li>COMSOL</li>
-            <li>LAMMPS</li>
-            <li>Blender</li>
-            <li>Aspen Plus</li>
-            <li>SolidWorks</li>
-            <li>AutoCAD</li>
-            <li>Adobe After Effects</li>
-            <li>Premiere</li>
-            <li>Audtion</li>
-        </ul>
-    </div>
-    <!-- End #skills -->
-
-    <div id="contact">
-        <h2>Contact Info</h2>
-        <div id="contact-form">
-
-            <!-- One Social Icon Block -->
-            <a href="mailto:phuaab@connect.ust.hk" class="email-link">
-                <article>
-                    <i class="fa fa-envelope fa-fw"></i>
-                    <span>phuaab@connect.ust.hk</span>
-                </article>
-            </a>
-            <!-- End of One Social Icon Block -->
-
-            <article>
-                <i class="fa fa-phone fa-fw"></i>
-                <span>(+86)13316921389, HK: (+1)54833255</span>
-            </article>
-            <article>
-                <i class="fa fa-home fa-fw"></i>
-                <span>Lab 4141, Physics Department, HKUST, Hong Kong</span>
-            </article>
-            <article>
-                <i class="fa fa-weixin fa-fw"></i>
-                <span>13316921389</span>
-            </article>
-            <!-- <article>
-                <a href="https://github.com/phuaab" class="github-link">
-                    <i class="fa fa-github fa-fw"></i>
-                    <span>https://github.com/phuaab</span>
-                </a>
-            </article> -->
-            <a href="https://github.com/phuaab" target="_blank"> <!-- target="_blank" 表示新标签页打开 -->
-                <article>
-                    <i class="fa fa-github fa-fw"></i>
-                    <span>https://github.com/phuaab</span>
-                </article>
-            </a>            
-            <!-- <article>
-                <i class="fa fa-qq fa-fw"></i>
-                <span>huapeng</span>
-            </article> -->
-        </div>
-        <!-- End #contact-form -->
-    </div>
-    <!-- End #contact -->
-
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-sm-5 copyright">
-                    <p>
-                        Copyright &copy; <span id="current-year">2025</span> HUA Peng Portfolio
-                    </p>
-                </div>
-                <div class="col-sm-2 top">
-                    <span id="to-top">
-                        <i class="fa fa-chevron-up" aria-hidden="true"></i>
-                    </span>
-                </div>
-                <div class="col-sm-5 social">
-                    <ul>
-                        <li>
-                            <a href="https://github.com/phuaab" target="_blank"><i class="fa fa-github"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        <!-- <li>
-                            <a href="https://stackoverflow.com/" target="_blank"><i class="fa fa-stack-overflow"
-                                    aria-hidden="true"></i></a>
-                        </li> -->
-                        <li>
-                            <a href="https://www.linkedin.com/in/peng-hua-b799b8223?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3B2bSX1nLHR3y4I4f6v%2FT72w%3D%3D" target="_blank"><i class="fa fa-linkedin"
-                                    aria-hidden="true"></i></a>
-                        </li>
-                        
-
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!-- End footer -->
-    <!-- 加载jQuery 1.12.4的压缩版（jquery.min.js）。jQuery是一个广泛使用的JavaScript库，用于简化DOM操作、事件处理、动画等前端功能 -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <!-- 引入Google开发的 ​**<model-viewer>​ Web组件，用于在浏览器中展示交互式3D模型**​（支持.glb/.glTF等格式） -->
-    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
-    <!-- 加载位于本地路径 ​**js/scripts.js​ 的JavaScript文件，通常是开发者编写的业务逻辑代码**​（如页面交互、数据处理） -->
-    <script src="js/scripts.js"></script>
-
+  </dialog>
 </body>
-
 </html>

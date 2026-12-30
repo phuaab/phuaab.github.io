@@ -1,3 +1,24 @@
+# Peng Hua · Academic portfolio
+
+[phuaab.github.io](https://phuaab.github.io/) is a bilingual academic portfolio served directly from the root of `main` on GitHub Pages. Run `python3 -m http.server 8000` in this directory to preview it at <http://localhost:8000>. The current page requires no build step.
+
+## Maintaining the site
+
+- Edit the English text and the corresponding `data-zh` attributes together in `index.html`. The page defaults to English and remembers the selected language locally.
+- Each research link points to an original file in `assets/fulls/`. Supply separate alt text for the thumbnail and the complete figure. The decorative cover illustration is independent of the research data.
+- Edit layout in `css/portfolio.css`, navigation and language behavior in `js/portfolio.js`, and the media filters and viewer in `js/gallery.js`.
+- The [doctoral thesis](https://doi.org/10.14711/thesis-hdl174685) is listed with its 2026 award year. The downloadable CV is the original August 2025 edition.
+
+## December 2026 update
+
+The goal was to make research, publications and contact details easy to find on phones and desktops while keeping existing links usable. Content review reconciled dates with the CV and checked the figure captions against the media. Implementation covered the bilingual layout and the accessible gallery. Independent browser tests covered keyboard and pointer interaction, followed by integrated checks of downloads, rendering and links.
+
+Local checks passed in Chrome at 1440 × 900 and 390 × 844 for both languages, the three filters, all six media files, video playback and focus restoration. Further checks covered widths from 320 to 1920 pixels, copying the email address, an exact PDF download, and access to media without JavaScript. Both scripts passed `node --check`.
+
+---
+
+The original template documentation below describes the legacy layout and build tools.
+
 # Dev Portfolio
 
 🚀 **[Dev Portfolio V2 has arrived. Meet Devfolio, a modern portfolio + blog template built with GatsbyJS and TailwindCSS](https://github.com/RyanFitzgerald/devfolio)** 🚀

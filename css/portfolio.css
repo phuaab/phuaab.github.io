@@ -93,6 +93,35 @@ h3 { font-size:clamp(1.25rem,1.6vw,1.48rem); letter-spacing:-.025em; font-weight
 .skills > div { display:grid; grid-template-columns:27% 1fr; gap:.75rem }
 .skills > div + div { margin-top:1.05rem; border-top:1px solid var(--line); padding-top:1.05rem }
 .skills dt { font-weight:bold }
+.github-lead p { color:var(--muted); margin-top:.8rem }
+.github-lead a { display:inline-flex; align-items:center; gap:.25rem; margin-top:.45rem; font-weight:600 }
+.github-lead .icon { width:1em; height:1em }
+.github-lead a, .commit-repo, #github-retry, .github-feed noscript a { color:var(--blue) }
+#github a:hover, #github-retry:hover { color:var(--blue); text-decoration:underline; text-underline-offset:.2em }
+.github-feed { min-width:0; overflow-wrap:anywhere }
+#github-commits { margin:0; padding:0; list-style:none }
+#github-commits li {
+  position:relative; padding-left:2rem; display:grid; align-items:baseline;
+  grid-template-columns:auto 1fr auto;
+  grid-template-areas:"repo id date" "title title title"; gap:.4rem .85rem;
+}
+#github-commits li:not(:last-child) { padding-bottom:1.7rem }
+#github-commits li:not(:last-child)::before {
+  content:""; position:absolute; top:.75rem; left:.5rem;
+  height:100%; width:1px; background:#c7d5e8;
+}
+#github-commits li::after {
+  content:""; position:absolute; left:.5rem; top:.75rem; transform:translate(-50%,-50%);
+  width:.55rem; height:.55rem; border:2px solid var(--blue); border-radius:50%; background:var(--tint);
+}
+#github-commits li:first-child::after { background:var(--blue) }
+.commit-repo { grid-area:repo; font-size:.94rem; font-weight:600 }
+#github-commits code { grid-area:id; color:var(--muted); font-size:.85rem; white-space:nowrap }
+#github-commits time { grid-area:date; color:var(--muted); font-size:.91rem; font-variant-numeric:tabular-nums }
+.commit-title { grid-area:title; justify-self:start; font-size:1.16rem; font-weight:600; line-height:1.4; letter-spacing:-.012em }
+#github-status { color:var(--muted) }
+#github-commits:not(:empty) ~ #github-status:not([hidden]) { margin-top:1.25rem }
+#github-retry { margin-left:.5rem; min-height:44px; font-weight:600 }
 address { font-style:normal; color:#c4cfe0 }
 address p { margin-top:.6rem; text-wrap:pretty }
 .phones { display:flex; flex-wrap:wrap; gap:.35rem 1.5rem }
@@ -194,6 +223,14 @@ body:has(#viewer[open]) { overflow:hidden }
   .portrait { width:80px; height:80px }
   .email { font-size:clamp(1rem,5.6vw,1.46rem); gap:2px }
 }
+@media (max-width:700px), (max-width:45em) {
+  #github-commits li {
+    padding-left:1.65rem; grid-template-columns:1fr auto;
+    grid-template-areas:"repo repo" "title title" "date id"; gap:.32rem .65rem;
+  }
+  .github-lead p { margin-top:.55rem }
+  .commit-title { font-size:1.1rem }
+}
 @media (max-width:370px), (max-width:23em) {
   .button { padding-inline:.83rem; font-size:.875rem }
   .filters button { padding-inline:min(.92rem,3vw) }
@@ -221,5 +258,6 @@ body:has(#viewer[open]) { overflow:hidden }
   .split { display:block }
   .split h2 { margin-bottom:1rem }
   .intro { max-width:none }
-  article,.project-link { break-inside:avoid }
+  article,.project-link,#github-commits li { break-inside:avoid }
+  #github-retry { display:none }
 }

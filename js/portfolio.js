@@ -30,7 +30,7 @@
     // Keep the visible entry in place when translated text changes the height above it.
     const section = sections[current];
     const bar = header.offsetHeight;
-    const entries = section.querySelectorAll('.project-link:not([hidden]), article, .skills > div');
+    const entries = section.querySelectorAll('.project-link:not([hidden]), article, .skills > div, #github-commits li');
     // Scrolling to a heading can leave a fractional pixel below the header.
     const anchor = [...entries].reverse().find(entry => entry.getBoundingClientRect().top <= bar + 1) || section;
     const before = anchor.getBoundingClientRect().top;
@@ -48,6 +48,7 @@
 
   function toggleMenu(open) {
     header.classList.toggle('open', open);
+    if (open) document.querySelector('#navigation').scrollTop = 0;
     menu.setAttribute('aria-expanded', String(open));
     menu.querySelector('use').setAttribute('href', open ? '#close' : '#menu');
   }

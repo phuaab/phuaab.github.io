@@ -21,6 +21,14 @@ Browser testing reproduced clipped chart labels, uneven summaries and jumps when
 
 Independent review caught two more cases involving large text and landscape phones. After those fixes, local checks passed in Chrome, Firefox and WebKit for both languages, all three filters, section navigation, the image viewer and links with JavaScript disabled. Chrome checks also covered 16, 20 and 24 px default fonts at widths from 320 to 2560 px, video playback and the CV download.
 
+### GitHub activity
+
+The bilingual [GitHub activity](https://phuaab.github.io/#github) section shows up to five recent public commits authored by `phuaab`. An independent check found that GitHub commit search missed this site, which is a fork. To cover that gap, `js/github-activity.js` supplements search results with default-branch commits from up to six recently pushed public repositories owned by `phuaab`. It removes duplicate SHAs and sorts by committer date, newest first.
+
+The browser requests public data without credentials on page load and every ten minutes while the page is visible. The site keeps no permanent archive and needs no background job. The profile link works without JavaScript.
+
+Independent review led to fixes for delayed responses during navigation, long repository names and partial rate limits. Chrome tests confirmed that the live API returned `edf0268` and that both languages worked at widths from 320 to 2560 px. Browser tests used simulated time and API responses to verify automatic refresh, retries and offline behavior.
+
 ---
 
 The original template documentation below describes the legacy layout and build tools.

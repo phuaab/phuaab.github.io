@@ -42,17 +42,22 @@ nav a[aria-current]::after { content:""; position:absolute; bottom:0; height:2px
 .nav-actions { order:1 }
 #language { gap:7px; padding-inline-start:24px; position:relative; color:white }
 #language::before { content:""; position:absolute; left:0; height:19px; width:1px; background:#ffffff40 }
-#about { position:relative; isolation:isolate; color:white; background:var(--night); outline:none; border-radius:0 }
-.hero-art, #about::after { position:absolute; inset:0; width:100%; height:100%; z-index:-1 }
-.hero-art { object-fit:cover; object-position:center 55% }
-#about::after { content:""; background:linear-gradient(90deg, #020b1b 0%, #020b1bf2 27%, #030d20ab 42%, transparent 64%) }
-.hero-content { display:flex; flex-direction:column; justify-content:center; align-items:flex-start; min-height:clamp(525px,39.5vw,650px); padding-block:4.8rem 5.2rem }
+#about { color:white; background:var(--night); outline:none; border-radius:0 }
+.hero-layout {
+  display:grid; grid-template-columns:minmax(0, .92fr) minmax(0, 1fr);
+  column-gap:5%; padding-block:clamp(3.4rem,5.2vw,5rem);
+}
+.hero-content { display:flex; flex-direction:column; align-items:flex-start }
+.hero-art {
+  width:100%; height:100%; min-height:0; object-fit:cover; object-position:right center;
+  border-radius:8px; outline:1px solid #ffffff26; outline-offset:-1px;
+}
 h1, h2, h3 { line-height:1.16; text-wrap:balance }
-h1 { font-size:clamp(4.4rem,6.5vw,6.25rem); font-weight:600; letter-spacing:-.045em; line-height:1.06 }
+h1 { font-size:clamp(3.6rem,5.7vw,5rem); font-weight:600; letter-spacing:-.04em; line-height:1.06 }
 .other-name { color:#abbdd2; font-weight:400; font-size:.4em; letter-spacing:.04em; vertical-align:.09em }
-.degree { font-size:clamp(1.36rem,1.85vw,1.85rem); line-height:1.35; color:var(--aqua); letter-spacing:-.022em; font-weight:500; margin-top:1.45rem }
+.degree { font-size:clamp(1.36rem,1.85vw,1.7rem); line-height:1.35; color:var(--aqua); letter-spacing:-.022em; font-weight:500; margin-top:1.35rem }
 .university { margin-top:.36rem; color:#e1e8f2; font-size:1.1rem }
-.intro { margin-top:1.45rem; font-size:1.125rem; color:#c1d0e2; line-height:1.62; max-width:min(31rem,47%) }
+.intro { margin-top:1.45rem; font-size:1.125rem; color:#c1d0e2; line-height:1.62; max-width:31rem; text-wrap:pretty }
 .actions { gap:.875rem; margin-top:2rem; max-width:100%; flex-wrap:wrap; align-items:stretch }
 .button { justify-content:center; gap:.65rem; border-radius:8px; min-height:49px; font-size:1rem; font-weight:600; padding:.65rem 1.4rem; transition:background-color .18s, transform .18s }
 .button:hover { transform:translateY(-2px) }
@@ -160,8 +165,7 @@ body:has(#viewer[open]) { overflow:hidden }
   .bar { gap:1rem }
   nav { gap:1rem }
   #language { padding-inline-start:1rem }
-  #about::after { background:linear-gradient(90deg, #020b1b 0%, #020b1bf5 31%, #030d20bc 50%, transparent 78%) }
-  .intro { max-width:51% }
+  .university { font-size:1rem }
   .gallery { column-gap:1.25rem }
   .split { grid-template-columns:26% 1fr; gap:4% }
   .skills > div { grid-template-columns:30% 1fr }
@@ -183,24 +187,24 @@ body:has(#viewer[open]) { overflow:hidden }
   .no-js header { position:relative }
   .no-js .bar { height:auto; flex-wrap:wrap; padding-block:12px }
   .no-js nav { display:flex; position:static; flex-wrap:wrap; gap:0 1.1rem; padding:0; box-shadow:none }
-  .hero-content { min-height:490px; padding-block:3.4rem }
-  .intro { max-width:58%; font-size:1.07rem }
-  .degree { font-size:1.36rem }
-  .university { font-size:1rem }
-  #about::after { background:linear-gradient(90deg, #020b1b 0%, #020b1be8 34%, #030d20c9 60%, transparent 97%) }
-  .hero-art { object-position:35% center }
-  .secondary { background:#05172dda }
+  .hero-layout { grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); column-gap:4% }
+  .hero-art { object-position:87% center }
+  .intro { font-size:1.07rem }
+  .degree { font-size:1.32rem }
+  .university { text-wrap:balance }
+  .button { padding-inline:1rem }
   .gallery { grid-template-columns:repeat(2, minmax(0,1fr)); gap:2.25rem 1.45rem }
   .split { grid-template-columns:1fr; gap:2rem }
   .edu-lead { display:flex; align-items:center; justify-content:space-between }
   .portrait { margin:0; width:102px; height:102px; border-radius:50%; object-fit:cover }
 }
+@media (max-width:700px), (max-width:46em) {
+  .hero-layout { grid-template-columns:minmax(0,1fr); gap:2rem; padding-block:2.8rem }
+  .hero-art { height:auto; aspect-ratio:1.95; object-position:right center }
+}
 @media (max-width:700px) {
   :root { --page:89%; --header:64px }
   .section { padding-block:2.8rem }
-  .hero-content { padding-block:3.2rem clamp(12.2rem,47vw,16rem); min-height:auto }
-  .hero-art { object-fit:cover; object-position:88% 60%; height:clamp(19rem,68vw,26rem); top:auto; mask-image:linear-gradient(to bottom,transparent,#000 48%) }
-  #about::after { background:linear-gradient(180deg, transparent 39%, #030c1cd9 56%, transparent 85%) }
   h1 { font-size:min(16vw,clamp(2.95rem,12vw,4.3rem)) }
   .degree { margin-top:1.22rem; font-size:clamp(1.12rem,4.65vw,1.45rem) }
   .university { margin-top:.43rem; max-width:27rem; font-size:1rem; line-height:1.47; text-wrap:balance }
@@ -250,10 +254,11 @@ body:has(#viewer[open]) { overflow:hidden }
   .button:hover { transform:none }
 }
 @media print {
-  header, #viewer, .filters, .actions, .hero-art, #about::after, #copy-email, .bottom, .portrait { display:none!important }
+  header, #viewer, .filters, .actions, .hero-art, #copy-email, .bottom, .portrait { display:none!important }
   #about, footer, .tint { color:black; background:none }
   #about *, footer * { color:black }
-  .section,.hero-content { padding-block:1.5rem; min-height:0 }
+  .section,.hero-layout { padding-block:1.5rem }
+  .hero-layout { display:block }
   .gallery { grid-template-columns:repeat(2,1fr) }
   .split { display:block }
   .split h2 { margin-bottom:1rem }

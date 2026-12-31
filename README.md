@@ -21,6 +21,8 @@ Browser testing reproduced clipped chart labels, uneven summaries and jumps when
 
 Independent review caught two more cases involving large text and landscape phones. After those fixes, local checks passed in Chrome, Firefox and WebKit for both languages, all three filters, section navigation, the image viewer and links with JavaScript disabled. Chrome checks also covered 16, 20 and 24 px default fonts at widths from 320 to 2560 px, video playback and the CV download.
 
+The introduction now shares the navigation and research margins. Its text and illustration sit side by side on wide screens and stack on narrow screens. Independent Chrome checks covered both languages at 39 viewport widths and three font sizes. At 1816 px wide, the name and illustration each leave 318 px at the outer edge.
+
 ### GitHub activity
 
 The bilingual [GitHub activity](https://phuaab.github.io/#github) section shows up to five recent public commits authored by `phuaab`. An independent check found that GitHub commit search missed this site, which is a fork. To cover that gap, `js/github-activity.js` supplements search results with default-branch commits from up to six recently pushed public repositories owned by `phuaab`. It removes duplicate SHAs and sorts by committer date, newest first.

@@ -42,30 +42,38 @@ nav a[aria-current]::after { content:""; position:absolute; bottom:0; height:2px
 .nav-actions { order:1 }
 #language { gap:7px; padding-inline-start:24px; position:relative; color:white }
 #language::before { content:""; position:absolute; left:0; height:19px; width:1px; background:#ffffff40 }
-#about { color:white; background:var(--night); outline:none; border-radius:0 }
+#about { outline:none; border-radius:0 }
 .hero-layout {
-  display:grid; grid-template-columns:minmax(0, .92fr) minmax(0, 1fr);
-  column-gap:5%; padding-block:clamp(3.4rem,5.2vw,5rem);
+  display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));
+  column-gap:5%; padding-block:clamp(3.4rem,5.2vw,5rem); border-bottom:1px solid var(--line);
 }
-.hero-content { display:flex; flex-direction:column; align-items:flex-start }
-.hero-art {
-  width:100%; height:100%; min-height:0; object-fit:cover; object-position:right center;
-  border-radius:8px; outline:1px solid #ffffff26; outline-offset:-1px;
+.hero-content { display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between }
+.hero-figure { align-self:center; min-width:0 }
+.hero-figure figure { margin:0 }
+.hero-art { width:100%; height:auto }
+.hero-figure figcaption {
+  display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap;
+  gap:.5rem 1rem; margin-top:1rem; color:var(--muted); font-size:.94rem; line-height:1.45;
 }
+.hero-figure figcaption > :first-child { flex:1 1 12rem; text-wrap:balance }
+.figure-link { display:inline-flex; align-items:center; gap:.38rem; margin-left:auto; color:var(--blue); font-weight:500 }
+.figure-link .icon { width:1em; height:1em }
+.hero-figure:is(:hover,:focus-visible) .figure-link { text-decoration:underline; text-underline-offset:.2em }
 h1, h2, h3 { line-height:1.16; text-wrap:balance }
-h1 { font-size:clamp(3.6rem,5.7vw,5rem); font-weight:600; letter-spacing:-.04em; line-height:1.06 }
-.other-name { color:#abbdd2; font-weight:400; font-size:.4em; letter-spacing:.04em; vertical-align:.09em }
-.degree { font-size:clamp(1.36rem,1.85vw,1.7rem); line-height:1.35; color:var(--aqua); letter-spacing:-.022em; font-weight:500; margin-top:1.35rem }
-.university { margin-top:.36rem; color:#e1e8f2; font-size:1.1rem }
-.intro { margin-top:1.45rem; font-size:1.125rem; color:#c1d0e2; line-height:1.62; max-width:31rem; text-wrap:pretty }
+h1 { font:400 clamp(3.6rem,5.7vw,5rem)/1.06 Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif; letter-spacing:-.038em }
+.other-name { color:#5c6f87; font-size:.44em; letter-spacing:.04em; vertical-align:.09em }
+.degree { font-size:clamp(1.36rem,1.85vw,1.7rem); line-height:1.35; color:#155699; letter-spacing:-.022em; font-weight:500; margin-top:1.35rem }
+.university { margin-top:.36rem; font-size:1.1rem }
+.intro { margin-top:1.45rem; font-size:1.125rem; color:#3a4b60; line-height:1.62; max-width:31rem; text-wrap:pretty }
 .actions { gap:.875rem; margin-top:2rem; max-width:100%; flex-wrap:wrap; align-items:stretch }
 .button { justify-content:center; gap:.65rem; border-radius:8px; min-height:49px; font-size:1rem; font-weight:600; padding:.65rem 1.4rem; transition:background-color .18s, transform .18s }
 .button:hover { transform:translateY(-2px) }
-.primary { background:white; color:#091931; border:1px solid transparent }
-.primary:hover { background:#dceeff }
-.secondary { background:#071d374d; border:1px solid #899bb4 }
-.secondary:hover { background:#ffffff20 }
+.primary { background:#122d4f; color:white; border:1px solid transparent }
+.primary:hover { background:#194575 }
+.secondary { color:#122d4f; border:1px solid #899bb4 }
+.secondary:hover { background:var(--tint) }
 .section { padding-block:clamp(3.4rem,5.2vw,5rem) }
+#projects { padding-top:3.4rem }
 .tint { background:var(--tint) }
 .section-top { justify-content:space-between; flex-wrap:wrap; gap:1.5rem; margin-bottom:2.1rem }
 h2 { font-weight:600; letter-spacing:-.032em; font-size:clamp(2.1rem,3vw,2.9rem) }
@@ -188,7 +196,6 @@ body:has(#viewer[open]) { overflow:hidden }
   .no-js .bar { height:auto; flex-wrap:wrap; padding-block:12px }
   .no-js nav { display:flex; position:static; flex-wrap:wrap; gap:0 1.1rem; padding:0; box-shadow:none }
   .hero-layout { grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); column-gap:4% }
-  .hero-art { object-position:87% center }
   .intro { font-size:1.07rem }
   .degree { font-size:1.32rem }
   .university { text-wrap:balance }
@@ -200,11 +207,10 @@ body:has(#viewer[open]) { overflow:hidden }
 }
 @media (max-width:700px), (max-width:46em) {
   .hero-layout { grid-template-columns:minmax(0,1fr); gap:2rem; padding-block:2.8rem }
-  .hero-art { height:auto; aspect-ratio:1.95; object-position:right center }
 }
 @media (max-width:700px) {
   :root { --page:89%; --header:64px }
-  .section { padding-block:2.8rem }
+  .section, #projects { padding-block:2.8rem }
   h1 { font-size:min(16vw,clamp(2.95rem,12vw,4.3rem)) }
   .degree { margin-top:1.22rem; font-size:clamp(1.12rem,4.65vw,1.45rem) }
   .university { margin-top:.43rem; max-width:27rem; font-size:1rem; line-height:1.47; text-wrap:balance }
@@ -254,10 +260,10 @@ body:has(#viewer[open]) { overflow:hidden }
   .button:hover { transform:none }
 }
 @media print {
-  header, #viewer, .filters, .actions, .hero-art, #copy-email, .bottom, .portrait { display:none!important }
+  header, #viewer, .filters, .actions, .hero-figure, #copy-email, .bottom, .portrait { display:none!important }
   #about, footer, .tint { color:black; background:none }
   #about *, footer * { color:black }
-  .section,.hero-layout { padding-block:1.5rem }
+  .section, #projects, .hero-layout { padding-block:1.5rem }
   .hero-layout { display:block }
   .gallery { grid-template-columns:repeat(2,1fr) }
   .split { display:block }

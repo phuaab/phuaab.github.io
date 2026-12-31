@@ -48,17 +48,19 @@ nav a[aria-current]::after { content:""; position:absolute; bottom:0; height:2px
   column-gap:5%; padding-block:clamp(3rem,4vw,4rem); border-bottom:1px solid var(--line);
 }
 .hero-content { display:flex; flex-direction:column; align-items:flex-start; justify-content:space-around }
-.hero-figure { align-self:center; min-width:0 }
-.hero-figure figure { margin:0 }
-.hero-art { width:100%; height:auto; overflow:hidden }
+.hero-figure { margin:0; align-self:center; min-width:0 }
+.figure-link { display:block; width:min(100%,24rem); margin-inline:auto; cursor:zoom-in }
+.hero-art { width:100%; height:auto }
 .hero-figure figcaption {
-  display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap;
-  gap:.5rem 1rem; margin-top:1rem; color:var(--muted); font-size:.94rem; line-height:1.45;
+  margin-top:1.15rem; padding-top:.85rem; text-align:center;
+  border-top:1px solid var(--line); line-height:1.5;
 }
-.hero-figure figcaption > :first-child { flex:1 1 12rem; text-wrap:balance }
-.figure-link { display:inline-flex; align-items:center; gap:.38rem; margin-left:auto; color:var(--blue); font-weight:500 }
-.figure-link .icon { width:1em; height:1em }
-.hero-figure:is(:hover,:focus-visible) .figure-link { text-decoration:underline; text-underline-offset:.2em }
+.figure-credit {
+  display:flex; flex-wrap:wrap; justify-content:center; align-items:baseline;
+  gap:.2rem .95rem; margin-top:.3rem; font-size:.875rem; color:var(--muted);
+}
+.figure-credit a { color:var(--blue) }
+.figure-credit a:hover { text-decoration:underline; text-underline-offset:.2em }
 h1, h2, h3 { line-height:1.16; text-wrap:balance }
 h1 { font:400 clamp(3.6rem,5.7vw,5rem)/1.06 Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", serif; letter-spacing:-.038em }
 .other-name { color:#5c6f87; font-size:.44em; letter-spacing:.04em; vertical-align:.09em }

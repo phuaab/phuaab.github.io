@@ -5,7 +5,7 @@
 ## Maintaining the site
 
 - Edit the English text and the corresponding `data-zh` attributes together in `index.html`. The page defaults to English and remembers the selected language locally.
-- Each research link points to an original file in `assets/fulls/`. Supply separate alt text for the thumbnail and the complete figure. The introduction shows the upper-left panel of `md_simulation3.jpg` through an SVG viewBox. If the source changes, verify the viewBox, source dimensions and bilingual labels. The link, gallery and social preview use the full six-panel figure.
+- Each research link points to an original file in `assets/fulls/`. Supply separate alt text for the thumbnail and the complete figure. The homepage and social preview use `assets/fulls/matter-fig1a.png`. Keep the source credit, full-size link and bilingual caption with the figure.
 - Edit layout in `css/portfolio.css`, navigation and language behavior in `js/portfolio.js`, and the media filters and viewer in `js/gallery.js`.
 - When changing the stylesheet, update its `?v=` value in `index.html` to the first eight characters of the file's SHA-256 digest so returning visitors fetch the matching styles.
 - The [doctoral thesis](https://doi.org/10.14711/thesis-hdl174685) is listed with its 2026 award year. The downloadable CV is the original August 2025 edition.
@@ -22,7 +22,9 @@ Browser testing reproduced clipped chart labels, uneven summaries and jumps when
 
 Independent review caught two more cases involving large text and landscape phones. After those fixes, local checks passed in Chrome, Firefox and WebKit for both languages, all three filters, section navigation, the image viewer and links with JavaScript disabled. Chrome checks also covered 16, 20 and 24 px default fonts at widths from 320 to 2560 px, video playback and the CV download.
 
-The introduction shares the navigation and research margins. The desktop layout gives equal space to the profile and the research figure. On phones the figure follows the text. To keep the plot labels legible, the introduction focuses on the solid at ρ = 0.7100. This panel includes both axis titles, an unobstructed legend and the local density map. Independent browser checks covered alignment, bilingual labels and access to the complete figure.
+The introduction shares the navigation and research margins. The desktop layout gives equal space to the profile and a single diagram. On phones the figure follows the text. Independent browser checks covered alignment, bilingual labels and the full-size link.
+
+The homepage diagram is an excerpt from Peng Hua and Yilong Han, [Searching for various melting scenarios of 2D crystals](https://doi.org/10.1016/j.matt.2023.12.013), *Matter* **7**, 19–22 (2024). The upper diagram of Figure 1A was cropped from page 3 of the [authors’ manuscript](https://arxiv.org/pdf/2410.11286v1#page=3) and rendered as a PNG without redrawing the paths or labels. The [manuscript](https://arxiv.org/abs/2410.11286) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The original six-panel structure-factor figure remains in the research gallery.
 
 A follow-up test reproduced the full-width illustration when Chrome reused the old stylesheet. The page now requests a versioned stylesheet. With the old CSS still cached, the new page left 299.5 px on each side at 1779 px. Independent layout tests covered both languages and enlarged text.
 

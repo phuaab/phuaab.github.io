@@ -45,12 +45,12 @@ nav a[aria-current]::after { content:""; position:absolute; bottom:0; height:2px
 #about { outline:none; border-radius:0 }
 .hero-layout {
   display:grid; grid-template-columns:repeat(2, minmax(0, 1fr));
-  column-gap:5%; padding-block:clamp(3.4rem,5.2vw,5rem); border-bottom:1px solid var(--line);
+  column-gap:5%; padding-block:clamp(3rem,4vw,4rem); border-bottom:1px solid var(--line);
 }
-.hero-content { display:flex; flex-direction:column; align-items:flex-start; justify-content:space-between }
+.hero-content { display:flex; flex-direction:column; align-items:flex-start; justify-content:space-around }
 .hero-figure { align-self:center; min-width:0 }
 .hero-figure figure { margin:0 }
-.hero-art { width:100%; height:auto }
+.hero-art { width:100%; height:auto; overflow:hidden }
 .hero-figure figcaption {
   display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap;
   gap:.5rem 1rem; margin-top:1rem; color:var(--muted); font-size:.94rem; line-height:1.45;
@@ -64,7 +64,7 @@ h1 { font:400 clamp(3.6rem,5.7vw,5rem)/1.06 Georgia, "Times New Roman", "Songti 
 .other-name { color:#5c6f87; font-size:.44em; letter-spacing:.04em; vertical-align:.09em }
 .degree { font-size:clamp(1.36rem,1.85vw,1.7rem); line-height:1.35; color:#155699; letter-spacing:-.022em; font-weight:500; margin-top:1.35rem }
 .university { margin-top:.36rem; font-size:1.1rem }
-.intro { margin-top:1.45rem; font-size:1.125rem; color:#3a4b60; line-height:1.62; max-width:31rem; text-wrap:pretty }
+.intro { margin-top:1.45rem; font-size:1.2rem; color:#3a4b60; line-height:1.62; max-width:29rem; text-wrap:pretty }
 .actions { gap:.875rem; margin-top:2rem; max-width:100%; flex-wrap:wrap; align-items:stretch }
 .button { justify-content:center; gap:.65rem; border-radius:8px; min-height:49px; font-size:1rem; font-weight:600; padding:.65rem 1.4rem; transition:background-color .18s, transform .18s }
 .button:hover { transform:translateY(-2px) }

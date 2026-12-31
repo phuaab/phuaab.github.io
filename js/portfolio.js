@@ -25,10 +25,24 @@
     document.querySelector('.other-name').lang = switcher.lang;
     document.title = zh ? '花鹏 (Peng Hua) | 纳米科学与技术' : englishTitle;
     status.textContent = '';
-    updateNav();
   }
   switcher.addEventListener('click', () => {
+    // Keep the visible entry in place when translated text changes the height above it.
+    const section = sections[current];
+    const bar = header.offsetHeight;
+    const entries = section.querySelectorAll('.project-link:not([hidden]), article, .skills > div');
+    // Scrolling to a heading can leave a fractional pixel below the header.
+    const anchor = [...entries].reverse().find(entry => entry.getBoundingClientRect().top <= bar + 1) || section;
+    const before = anchor.getBoundingClientRect().top;
+    const pinned = atEnd();
     setLanguage(doc.lang === 'en');
+    if (pinned) {
+      const block = current === sections.length - 1 ? 'end' : 'start';
+      section.scrollIntoView({ block, behavior: 'instant' });
+    } else {
+      window.scrollBy({ top: anchor.getBoundingClientRect().top - before, behavior: 'instant' });
+    }
+    updateNav();
     try { localStorage.setItem('peng-hua-language', doc.lang); } catch { /* Session only. */ }
   });
 
@@ -52,12 +66,18 @@
   });
 
   let current;
+  function atEnd() {
+    return window.innerHeight + window.scrollY >= doc.scrollHeight - 3;
+  }
   function updateNav() {
-    const atEnd = window.innerHeight + window.scrollY >= doc.scrollHeight - 3;
-    const top = header.offsetHeight + 48;
+    const bar = header.offsetHeight;
     let index = sections.length - 1;
-    if (!atEnd) {
-      while (index > 0 && sections[index].getBoundingClientRect().top > top) index--;
+    if (atEnd()) {
+      // On tall screens several links can share the same final scroll position.
+      const target = links.findIndex(link => link.hash === location.hash);
+      if (target >= 0 && sections[target].getBoundingClientRect().top >= bar - 3) index = target;
+    } else {
+      while (index > 0 && sections[index].getBoundingClientRect().top > bar + 48) index--;
     }
     if (index === current) return;
     current = index;
@@ -67,6 +87,7 @@
     });
   }
   window.addEventListener('scroll', updateNav, {passive: true});
+  window.addEventListener('hashchange', updateNav);
   window.addEventListener('resize', () => {
     if (!menu.offsetWidth) toggleMenu(false);
     updateNav();
@@ -92,4 +113,5 @@
   let zh = false;
   try { zh = localStorage.getItem('peng-hua-language') === 'zh-CN'; } catch { /* Default English. */ }
   setLanguage(zh);
+  updateNav();
 })();

@@ -15,6 +15,12 @@ The goal was to make research, publications and contact details easy to find on 
 
 Local checks passed in Chrome at 1440 × 900 and 390 × 844 for both languages, the three filters, all six media files, video playback and focus restoration. Further checks covered widths from 320 to 1920 pixels, copying the email address, an exact PDF download, and access to media without JavaScript. Both scripts passed `node --check`.
 
+### Responsive layout follow-up
+
+Browser testing reproduced clipped chart labels, uneven summaries and jumps when switching languages. The layout now preserves thumbnail proportions, places media labels below the images and aligns summaries within each row. The language switch keeps the current entry in view. On tall screens the selected link distinguishes Skills from Contact when both lead to the bottom of the page.
+
+Independent review caught two more cases involving large text and landscape phones. After those fixes, local checks passed in Chrome, Firefox and WebKit for both languages, all three filters, section navigation, the image viewer and links with JavaScript disabled. Chrome checks also covered 16, 20 and 24 px default fonts at widths from 320 to 2560 px, video playback and the CV download.
+
 ---
 
 The original template documentation below describes the legacy layout and build tools.

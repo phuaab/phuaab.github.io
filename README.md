@@ -8,7 +8,7 @@
 - Each research link points to an original file in `assets/fulls/`. Supply separate alt text for the thumbnail and the complete figure. The homepage and social preview use `assets/fulls/matter-fig1a.png`. Keep the source credit, full-size link and bilingual caption with the figure.
 - Edit layout in `css/portfolio.css`, navigation and language behavior in `js/portfolio.js`, and the media filters and viewer in `js/gallery.js`.
 - When changing the stylesheet, update its `?v=` value in `index.html` to the first eight characters of the file's SHA-256 digest so returning visitors fetch the matching styles.
-- The [doctoral thesis](https://doi.org/10.14711/thesis-hdl174685) is listed with its 2026 award year. The downloadable CV is the original August 2025 edition.
+- The [doctoral thesis](https://doi.org/10.14711/thesis-hdl174685) is listed with its 2026 award year. The [January 2027 CV](assets/Peng-Hua-CV-2027-01.pdf) and the publications list include the [2026 PNAS paper on knot tightening](https://doi.org/10.1073/pnas.2615990123).
 
 ## December 2026 update
 
